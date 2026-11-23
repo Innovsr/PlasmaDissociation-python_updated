@@ -1,7 +1,7 @@
 {
     "HPC":{
 	"account":"chmdsh_project",
-        "Runfolder":"Test",
+        "Runfolder":"Test_2",
         "repeats":10,
         "cores":8,
         "hours": 2,

@@ -154,7 +154,22 @@ def find_code_directory():
     )
 
 
-CODE_DIR = find_code_directory()
+#CODE_DIR = find_code_directory()
+CODE_DIR = (
+    Path.home()
+    / "PlasmaDissociation-python_updated"
+    / "code"
+)
+
+if not (CODE_DIR / "main.py").is_file():
+    raise FileNotFoundError(
+        f"main.py not found in {CODE_DIR}"
+    )
+
+if not (CODE_DIR / "setup.py").is_file():
+    raise FileNotFoundError(
+        f"setup.py not found in {CODE_DIR}"
+    )
 
 MAIN_PY = CODE_DIR / "main.py"
 
@@ -178,7 +193,7 @@ TRAJECTORY_FILES = (
 ################################################################################
 
 TIMESTEP_RE = re.compile(
-    r"^\s*\*\*Timestep:\s*(-?\d+)\s*$"
+    r"^\s*(?:\*\*)?Timestep:\s*(-?\d+)\s*$"
 )
 
 
