@@ -1,0 +1,101 @@
+file,end,frames,remaining,complete,first_break,last_break,breaks,late_break,stretch_or_pending,fragment_changed,cf2_final,fragments,decision
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-1/output/xyz.all,40000.0,4001,0,True,250.0,250.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-10/output/xyz.all,40000.0,4001,0,True,280.0,280.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-100/output/xyz.all,40000.0,4001,0,True,290.0,24540.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-11/output/xyz.all,40000.0,4001,0,True,760.0,3750.0,2,False,,False,0,C3HF5:1; F:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-12/output/xyz.all,40000.0,4001,0,True,230.0,230.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-13/output/xyz.all,40000.0,4001,0,True,670.0,9710.0,4,False,,False,0,CF:1; CHF:1; CHF2:1; F:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-14/output/xyz.all,40000.0,4001,0,True,260.0,260.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-15/output/xyz.all,40000.0,4001,0,True,670.0,7400.0,3,False,,False,1,CF2:1; CHF:1; CHF2:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-16/output/xyz.all,40000.0,4001,0,True,340.0,23090.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-17/output/xyz.all,40000.0,4001,0,True,850.0,37200.0,3,True,,True,0,C3HF4:1; F:2; H:1,EXTEND_CANDIDATE
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-18/output/xyz.all,40000.0,4001,0,True,520.0,20550.0,2,False,,False,1,CF2:1; CHF2:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-19/output/xyz.all,40000.0,4001,0,True,600.0,4850.0,2,False,,False,1,CF2:1; CHF2:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-2/output/xyz.all,40000.0,4001,0,True,260.0,260.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-20/output/xyz.all,40000.0,4001,0,True,460.0,16470.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-21/output/xyz.all,40000.0,4001,0,True,370.0,370.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-22/output/xyz.all,40000.0,4001,0,True,260.0,24870.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-23/output/xyz.all,40000.0,4001,0,True,280.0,280.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-24/output/xyz.all,40000.0,4001,0,True,250.0,250.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-25/output/xyz.all,40000.0,4001,0,True,340.0,340.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-26/output/xyz.all,40000.0,4001,0,True,250.0,17690.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-27/output/xyz.all,40000.0,4001,0,True,950.0,6520.0,5,False,,False,1,CF:1; CF2:1; CHF:1; F:2; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-28/output/xyz.all,40000.0,4001,0,True,790.0,1920.0,2,False,,False,0,C2HF4:1; CHF:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-29/output/xyz.all,40000.0,4001,0,True,670.0,29460.0,3,False,,False,0,C2F3:1; CHF2:1; F:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-3/output/xyz.all,40000.0,4001,0,True,900.0,10990.0,4,False,,False,0,CF:1; CHF:1; CHF2:1; F:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-30/output/xyz.all,40000.0,4001,0,True,310.0,20620.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-31/output/xyz.all,40000.0,4001,0,True,310.0,310.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-32/output/xyz.all,19800.0,1981,20200.0,False,640.0,15280.0,3,False,,,0,C3H2F3:1; F:3,INCOMPLETE
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-33/output/xyz.all,40000.0,4001,0,True,860.0,11750.0,4,False,,False,0,C2F2:1; CHF2:1; F:2; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-34/output/xyz.all,34120.0,3413,5880.0,False,560.0,31430.0,3,True,,,0,C3H2F3:1; F:3,INCOMPLETE
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-35/output/xyz.all,40000.0,4001,0,True,280.0,280.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-36/output/xyz.all,40000.0,4001,0,True,830.0,990.0,2,False,,False,0,C3HF5:1; F:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-37/output/xyz.all,40000.0,4001,0,True,500.0,5300.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-38/output/xyz.all,40000.0,4001,0,True,430.0,430.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-39/output/xyz.all,40000.0,4001,0,True,320.0,1840.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-4/output/xyz.all,40000.0,4001,0,True,280.0,280.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-40/output/xyz.all,40000.0,4001,0,True,420.0,10070.0,2,False,,False,0,C2F4:1; CHF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-41/output/xyz.all,40000.0,4001,0,True,820.0,820.0,1,False,,False,0,C3H2F5:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-42/output/xyz.all,40000.0,4001,0,True,300.0,4200.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-43/output/xyz.all,40000.0,4001,0,True,1040.0,16650.0,3,False,,False,0,C2HF3:1; CHF:1; F:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-44/output/xyz.all,40000.0,4001,0,True,240.0,1370.0,2,False,,False,0,C2F4:1; CHF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-45/output/xyz.all,40000.0,4001,0,True,270.0,270.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-46/output/xyz.all,40000.0,4001,0,True,680.0,680.0,1,False,,False,0,C3H2F5:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-47/output/xyz.all,40000.0,4001,0,True,770.0,3330.0,2,False,,False,0,C2HF3:1; CHF2:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-48/output/xyz.all,40000.0,4001,0,True,360.0,360.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-49/output/xyz.all,40000.0,4001,0,True,270.0,270.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-5/output/xyz.all,40000.0,4001,0,True,440.0,2370.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-50/output/xyz.all,40000.0,4001,0,True,260.0,260.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-51/output/xyz.all,40000.0,4001,0,True,410.0,1590.0,2,False,,False,0,C2F4:1; CHF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-52/output/xyz.all,40000.0,4001,0,True,360.0,360.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-53/output/xyz.all,40000.0,4001,0,True,1340.0,2320.0,2,False,,False,0,C2HF3:1; CHF2:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-54/output/xyz.all,40000.0,4001,0,True,740.0,740.0,1,False,,False,0,C2HF4:1; CHF2:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-55/output/xyz.all,40000.0,4001,0,True,1010.0,23250.0,3,False,,False,1,CF2:1; CHF:1; CHF2:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-56/output/xyz.all,40000.0,4001,0,True,240.0,13740.0,2,False,,False,0,C3HF5:1; F:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-57/output/xyz.all,40000.0,4001,0,True,490.0,490.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-58/output/xyz.all,40000.0,4001,0,True,340.0,340.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-59/output/xyz.all,40000.0,4001,0,True,440.0,440.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-6/output/xyz.all,40000.0,4001,0,True,1120.0,37840.0,7,True,,True,0,C:2; CHF2:1; F:4; H:1,EXTEND_CANDIDATE
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-60/output/xyz.all,40000.0,4001,0,True,710.0,920.0,2,False,,False,0,C2HF4:1; CHF:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-61/output/xyz.all,40000.0,4001,0,True,740.0,27180.0,5,False,,False,0,CF:2; CHF2:1; F:2; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-62/output/xyz.all,28910.0,2892,11090.0,False,580.0,22810.0,6,False,,,1,C2H:1; CF2:1; F:4; H:1,INCOMPLETE
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-63/output/xyz.all,40000.0,4001,0,True,270.0,13810.0,2,False,,False,0,C2F4:1; CHF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-64/output/xyz.all,40000.0,4001,0,True,260.0,260.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-65/output/xyz.all,40000.0,4001,0,True,370.0,370.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-66/output/xyz.all,40000.0,4001,0,True,220.0,220.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-67/output/xyz.all,40000.0,4001,0,True,320.0,320.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-68/output/xyz.all,40000.0,4001,0,True,550.0,5290.0,2,False,,False,0,C2F4:1; CHF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-69/output/xyz.all,40000.0,4001,0,True,610.0,2350.0,2,False,,False,1,CF2:1; CHF2:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-7/output/xyz.all,40000.0,4001,0,True,810.0,29510.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-70/output/xyz.all,40000.0,4001,0,True,1230.0,34660.0,5,True,,True,0,C2F:1; CHF2:1; F:3; H:1,EXTEND_CANDIDATE
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-71/output/xyz.all,40000.0,4001,0,True,480.0,480.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-72/output/xyz.all,40000.0,4001,0,True,1780.0,15810.0,3,False,,False,0,C2HF2:1; CHF2:1; F:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-73/output/xyz.all,40000.0,4001,0,True,810.0,22270.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-74/output/xyz.all,40000.0,4001,0,True,480.0,23310.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-75/output/xyz.all,40000.0,4001,0,True,240.0,3310.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-76/output/xyz.all,40000.0,4001,0,True,330.0,330.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-77/output/xyz.all,40000.0,4001,0,True,280.0,6780.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-78/output/xyz.all,11600.0,1161,28400.0,False,1530.0,9330.0,3,True,,,0,C3H2F3:1; F:3,INCOMPLETE
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-79/output/xyz.all,40000.0,4001,0,True,510.0,32150.0,2,True,,True,1,C2HF4:1; CF2:1; H:1,EXTEND_CANDIDATE
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-8/output/xyz.all,40000.0,4001,0,True,440.0,27210.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-80/output/xyz.all,40000.0,4001,0,True,680.0,11880.0,4,False,,False,1,CF:1; CF2:1; CHF2:1; F:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-81/output/xyz.all,40000.0,4001,0,True,990.0,13110.0,2,False,,False,1,CF2:1; CHF2:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-82/output/xyz.all,40000.0,4001,0,True,560.0,30120.0,2,False,,False,0,C2HF4:1; CHF:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-83/output/xyz.all,40000.0,4001,0,True,290.0,7590.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-84/output/xyz.all,40000.0,4001,0,True,1330.0,26610.0,2,False,,False,0,C2HF4:1; CHF:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-85/output/xyz.all,40000.0,4001,0,True,260.0,260.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-86/output/xyz.all,40000.0,4001,0,True,530.0,21030.0,3,False,,False,2,CF2:2; CHF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-87/output/xyz.all,40000.0,4001,0,True,600.0,4670.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-88/output/xyz.all,40000.0,4001,0,True,1030.0,22460.0,3,False,,False,0,C2HF2:1; CHF2:1; F:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-89/output/xyz.all,40000.0,4001,0,True,860.0,860.0,1,False,,False,0,C3H2F5:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-9/output/xyz.all,40000.0,4001,0,True,720.0,720.0,1,False,,False,0,C3H2F5:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-90/output/xyz.all,40000.0,4001,0,True,420.0,13420.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-91/output/xyz.all,40000.0,4001,0,True,310.0,310.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-92/output/xyz.all,40000.0,4001,0,True,300.0,2590.0,2,False,,False,1,C2HF4:1; CF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-93/output/xyz.all,40000.0,4001,0,True,1350.0,1540.0,2,False,,False,0,C2F4:1; CHF2:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-94/output/xyz.all,40000.0,4001,0,True,880.0,8330.0,2,False,,False,1,CF2:1; CHF2:2,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-95/output/xyz.all,40000.0,4001,0,True,420.0,420.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-96/output/xyz.all,40000.0,4001,0,True,470.0,3030.0,2,False,,False,0,C2HF4:1; CHF:1; F:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-97/output/xyz.all,40000.0,4001,0,True,370.0,370.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-98/output/xyz.all,40000.0,4001,0,True,330.0,330.0,1,False,,False,0,C3HF6:1; H:1,NO_LATE_WARNING
+/mnt/scratch/lgjs798/HFC236ca_WB97X-D_DEF2-TZVP_T_3500K/repetitions/rep-99/output/xyz.all,40000.0,4001,0,True,420.0,12670.0,2,False,,False,0,C3HF5:1; F:1; H:1,NO_LATE_WARNING

@@ -1,0 +1,24 @@
+============================================================
+BOMD TIMESTEP ANALYSIS SUMMARY
+============================================================
+Files found: 100
+Completed trajectories: 96
+Incomplete trajectories: 4
+Errors: 0
+
+TRAJECTORY CLASSIFICATION
+------------------------------------------------------------
+No late warning: 92
+Extension candidates: 4
+Insufficient data: 0
+
+CF2 FRAGMENT ANALYSIS
+------------------------------------------------------------
+CF2 at late-window start: 31
+CF2 at trajectory end: 32
+
+OVERALL RECOMMENDATION
+------------------------------------------------------------
+Flagged completed trajectories: 4/96 (4.2%)
+FEW LATE WARNINGS: Validate with a representative extension before claiming convergence.
+============================================================
